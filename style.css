@@ -10,7 +10,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  background: linear-gradient(135deg, #0d0221 0%, #1a0533 50%, #2d1b69 100%);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
@@ -20,16 +20,16 @@ body {
   border-radius: 28px;
   overflow: hidden;
   box-shadow:
-    0 30px 60px rgba(0, 0, 0, 0.5),
-    0 0 0 1px rgba(255, 255, 255, 0.08);
-  background: #1c1c1e;
+    0 30px 60px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(180, 140, 255, 0.15);
+  background: #1e0a3c;
   user-select: none;
 }
 
 /* ── Display ─────────────────────────────────────────── */
 .display {
   padding: 24px 24px 16px;
-  background: #1c1c1e;
+  background: #1e0a3c;
   text-align: right;
   min-height: 120px;
   display: flex;
@@ -40,7 +40,7 @@ body {
 
 .expression {
   font-size: 15px;
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(200, 170, 255, 0.5);
   min-height: 20px;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -50,7 +50,7 @@ body {
 .result {
   font-size: 56px;
   font-weight: 200;
-  color: #ffffff;
+  color: #f0e6ff;
   line-height: 1;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -66,7 +66,7 @@ body {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1px;
-  background: #3a3a3c;
+  background: #3b1f6e;
 }
 
 /* ── Individual Buttons ──────────────────────────────── */
@@ -86,39 +86,39 @@ body {
 }
 
 .btn:active {
-  filter: brightness(1.3);
+  filter: brightness(1.35);
   transform: scale(0.96);
 }
 
 /* Number buttons */
 .btn-number {
-  background: #2c2c2e;
-  color: #ffffff;
+  background: #2e1256;
+  color: #ede0ff;
 }
 
 /* Utility buttons  (AC, +/−, %) */
 .btn-utility {
-  background: #636366;
-  color: #ffffff;
+  background: #6a3fa6;
+  color: #f5eeff;
   font-size: 20px;
 }
 
 /* Operator buttons (÷ × − +) */
 .btn-operator {
-  background: #ff9f0a;
+  background: #a855f7;
   color: #ffffff;
   font-size: 28px;
   font-weight: 300;
 }
 
 .btn-operator.active {
-  background: #ffffff;
-  color: #ff9f0a;
+  background: #f0e6ff;
+  color: #a855f7;
 }
 
 /* Equals button */
 .btn-equals {
-  background: #ff9f0a;
+  background: #a855f7;
   color: #ffffff;
   font-size: 28px;
   font-weight: 300;
@@ -133,11 +133,11 @@ body {
 
 /* Hover glow (desktop) */
 @media (hover: hover) {
-  .btn-number:hover  { background: #3a3a3c; }
-  .btn-utility:hover { background: #7c7c80; }
+  .btn-number:hover  { background: #3d1a6e; }
+  .btn-utility:hover { background: #7e52b8; }
   .btn-operator:hover,
-  .btn-equals:hover  { background: #ffb340; }
-  .btn-operator.active:hover { background: #f0f0f0; }
+  .btn-equals:hover  { background: #c084fc; }
+  .btn-operator.active:hover { background: #e8d8ff; }
 }
 
 /* ── Responsive ──────────────────────────────────────── */
